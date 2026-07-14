@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://PerryWinkleLabs.github.io/converg3nce-get-chosen-by-ai//sitemap.xml

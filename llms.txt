@@ -1,0 +1,27 @@
+# Converg3nce. Get chosen by AI.
+
+> Your customers are already asking AI what to buy. We make sure the answer is you. Done for you AI visibility for skin...
+
+Done-for-you AI visibility for skincare and supplement brands. No guesswork. No waiting. Just results.
+
+## Services
+
+- AI visibility optimization
+- Site data restructuring
+- Brand verification
+- Citation building
+- Monthly monitoring
+- Model update defense
+
+## FAQ
+
+- What does AI visibility actually mean for my brand? When a shopper asks ChatGPT, Perplexity, or Claude which vitamin C serum to buy, the AI names a short list. The brands on that list get the click and the sale. The brands not on it are never seen. AI visibility means your brand is the one that gets named, consistently, across the models your buyers are already using.
+- How quickly will I see results? Most brands see measurable movement in their share of AI answers within 6 to 8 weeks of the optimization work going live. The audit findings are ready within the first week. Results compound over time as citations build and model trust solidifies.
+- Do I need a developer or technical team? No. Everything is done for you. We handle the site data restructuring, the citation building, the brand verification, and the monthly fixes. You review the reports and approve direction. No technical expertise required on your end.
+- What happens when AI models update? Model updates are exactly why our Model Update Defense service exists. Every time a major model releases an update, we recheck your brand's visibility, identify any gaps that opened, and ship the fixes. The goal is for every update to reinforce your position, not reset it.
+- Which AI platforms does this cover? We track and optimize your visibility across ChatGPT, Perplexity, and Claude, the three platforms driving the highest share of AI-assisted purchase decisions in skincare and supplements right now. As new platforms gain meaningful buyer traffic, we add them.
+- Is this only for skincare and supplements? Right now, yes. We built our method specifically for skincare and supplement brands because getting chosen in those categories comes down to verifiable proof: ingredients, clinical claims, third-party citations. That specificity is why it works. We take one brand per category and cannot make two brands the answer to the same question.
+
+## Links
+
+- [Homepage](https://PerryWinkleLabs.github.io/converg3nce-get-chosen-by-ai/)
